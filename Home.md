@@ -16,10 +16,6 @@ Customer Support Ticketing System built with B4X as backend
 - jStringutils
 - Velocity
 
-**Purchase the full source code:** \
-Price: ~~$120~~ **$60** *(50% discount until 31/07/2023)* \
-To purchase the source code, contact me at aeric80@gmail.com
-
 # Features
 - Server: jServer (For production, it is a compiled jar to run on Linux or Windows VPS)
 - Backend: Powered by EndsMeet framework and Web API Template 2 which produces JSON format REST API. Business logic coded with B4X.
@@ -58,12 +54,14 @@ https://127.0.0.1:6060/support
 5. To connect to MySQL server, go to Objects folder and open "config.ini". Uncomment the section for MySQL configuration. Save the file.
 6. In B4J project, comment the line '#AdditionalJar: sqlite-jdbc-3.41.2.1 and uncomment the line #AdditionalJar: mysql-connector-java-5.1.49. (Make sure you are using the correct version of connector)
 
-
 # YouTube
 
 [![Alt text](https://img.youtube.com/vi/B4VbuLgOdLk/0.jpg)](https://youtu.be/B4VbuLgOdLk)
 [![Alt text](https://img.youtube.com/vi/2YQFK8-ohnQ/0.jpg)](https://youtu.be/2YQFK8-ohnQ)
 
-Made with ❤ in B4X
+# Purchase
+Price: ~~$120~~ **$60** *(50% discount until 31/07/2023)* \
+To purchase the source code, contact me at aeric80@gmail.com
 
-Download and Develop with B4J for FREE: https://www.b4x.com/b4j.html
+Made with ❤ in B4X \
+Download and develop with B4J for FREE: https://www.b4x.com/b4j.html
