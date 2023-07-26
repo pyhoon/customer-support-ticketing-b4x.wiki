@@ -58,7 +58,7 @@ https://127.0.0.1:6060/support
 6. In B4J project, comment the line '#AdditionalJar: sqlite-jdbc-3.41.2.1 and uncomment the line #AdditionalJar: mysql-connector-java-5.1.49. (Make sure you are using the correct version of connector)
 
 
-**YouTube**
+# YouTube
 
 [![Alt text](https://img.youtube.com/vi/B4VbuLgOdLk/0.jpg)](https://youtu.be/B4VbuLgOdLk)
 [![Alt text](https://img.youtube.com/vi/2YQFK8-ohnQ/0.jpg)](https://youtu.be/2YQFK8-ohnQ)
