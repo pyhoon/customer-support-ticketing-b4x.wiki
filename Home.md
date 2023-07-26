@@ -56,12 +56,7 @@ https://127.0.0.1:6060/support
 4. You can hover your mouse pointer to Sub Process_Globals and a link will pop up showing "Click to browse". Click to open the app on your web browser.
 5. To connect to MySQL server, go to Objects folder and open "config.ini". Uncomment the section for MySQL configuration. Save the file.
 6. In B4J project, comment the line '#AdditionalJar: sqlite-jdbc-3.41.2.1 and uncomment the line #AdditionalJar: mysql-connector-java-5.1.49. (Make sure you are using the correct version of connector)
-9. Follow step #4 to #5 above.
 
-**Preview**
-<img src="https://github.com/pyhoon/customer-support-ticketing-b4x/raw/main/Preview/preview-01.png" title="Homepage" />
-<img src="https://github.com/pyhoon/customer-support-ticketing-b4x/raw/main/Preview/preview-02.png" title="Category" />
-<img src="https://github.com/pyhoon/customer-support-ticketing-b4x/raw/main/Preview/preview-03.png" title="Documentation" />
 
 **YouTube**
 
