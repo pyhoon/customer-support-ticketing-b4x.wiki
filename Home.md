@@ -16,8 +16,9 @@ Customer Support Ticketing System built with B4X as backend
 - jStringutils
 - Velocity
 
-Purchase the full source code: \
-Paypal:	https://paypal.me/aeric80/
+**Purchase the full source code:** \
+Price: ~~$120~~ **$60** *(50% discount until 31/07/2023)* \
+To purchase the source code, contact me at aeric80@gmail.com
 
 # Features
 - Server: jServer (For production, it is a compiled jar to run on Linux or Windows VPS)
