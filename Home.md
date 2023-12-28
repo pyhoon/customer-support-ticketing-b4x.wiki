@@ -1,7 +1,7 @@
 Welcome to the Customer Support Ticketing wiki!
 
 # Introduction
-Version: 0.12
+Version: 0.15
 
 Customer Support Ticketing System built with B4X as backend
 
@@ -46,7 +46,7 @@ Note: *I decided to remove the complexity of JWT and only focus on server sessio
 2. Open it with B4J IDE
 3. Run the project in Debug or Release mode. You will see something like this in the Logs:
 ```
-Support server (version = 0.12) is running on port 6000 (redirecting to port 6060)
+Support server (version = 0.15) is running on port 6000 (redirecting to port 6060)
 Open the following URL from your web browser
 https://127.0.0.1:6060/support
 ```
@@ -58,6 +58,7 @@ https://127.0.0.1:6060/support
 
 [![Alt text](https://img.youtube.com/vi/B4VbuLgOdLk/0.jpg)](https://youtu.be/B4VbuLgOdLk)
 [![Alt text](https://img.youtube.com/vi/2YQFK8-ohnQ/0.jpg)](https://youtu.be/2YQFK8-ohnQ)
+[![Alt text](https://img.youtube.com/vi/QEJDnknWiDw/0.jpg)](https://youtu.be/QEJDnknWiDw)
 
 # Purchase
 Price: ~~$120~~ **$60** *(50% discount until 31/07/2023)* \
