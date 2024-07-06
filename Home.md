@@ -3,7 +3,7 @@ Welcome to the Customer Support Ticketing wiki!
 # Introduction
 Version: 1.00
 
-Customer Support Ticketing System built with B4X as backend
+Customer Support Ticketing System built using B4X
 
 **Depends on following libraries:**
 - ByteConverter
