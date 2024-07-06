@@ -61,7 +61,7 @@ https://127.0.0.1:6060/support
 [![Alt text](https://img.youtube.com/vi/QEJDnknWiDw/0.jpg)](https://youtu.be/QEJDnknWiDw)
 
 # Purchase
-Price: ~~$120~~ **$60** *(50% discount until 31/07/2023)* \
+Price: ~~$120~~ **$60** *(50% discount until 31/07/2024)* \
 To purchase the source code, contact me at aeric80@gmail.com
 
 Made with ❤ in B4X \
