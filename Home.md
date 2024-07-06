@@ -46,7 +46,7 @@ Note: *I decided to remove the complexity of JWT and only focus on server sessio
 2. Open it with B4J IDE
 3. Run the project in Debug or Release mode. You will see something like this in the Logs:
 ```
-Support server (version = 0.15) is running on port 6000 (redirecting to port 6060)
+Support server (version = 1.00) is running on port 6000 (redirecting to port 6060)
 Open the following URL from your web browser
 https://127.0.0.1:6060/support
 ```
