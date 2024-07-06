@@ -1,7 +1,7 @@
 Welcome to the Customer Support Ticketing wiki!
 
 # Introduction
-Version: 0.15
+Version: 1.00
 
 Customer Support Ticketing System built with B4X as backend
 
